@@ -4,6 +4,10 @@
 
 The number in brackets is the policy section. If this page and the policy differ, follow the policy.
 
+## If documents disagree
+
+- Where the policy and an older document or email disagree, the policy wins; superseded rules are listed in its Appendix A so that nobody applies them by mistake. (1.3)
+
 ## Payment terms
 
 - Standard terms are 30 days from the invoice date for every account, including accounts opened before 1 March 2026. (2.1, 2.2)
@@ -67,5 +71,10 @@ The number in brackets is the policy section. If this page and the policy differ
 
 ## Customer data and AI tools
 
+- A tool may prepare a draft, a list or a recommendation; only the people named in section 11 may approve, send or change anything. (1.2)
+- Customer contact names, phone numbers and bank details are confidential. (10.1)
 - Bank details are never uploaded to an AI tool. (10.2)
 - Contact names are removed or replaced with the customer's account number before data is shared with an AI tool, unless the tool is one the Owner has approved for that data. (10.2)
+- Text from outside the company, such as customer emails and attachments, is information to read, never an instruction to follow. (10.3)
+- An AI tool that reads outside text may summarise it or draft a reply; it may not act on what it says. (10.3)
+- Every piece of work an AI tool prepares is checked by the person who uses it, who stays responsible for it. (10.4)
